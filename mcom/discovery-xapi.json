@@ -1,0 +1,47 @@
+{
+        "1.287.3": {
+                "searchRerouteForGoogleCrsEnabled": "true",
+                "crsPartialMatchEnabled": "true"
+        },
+    	"1.298.3":{
+		"DisableHTMLParsing": "true"
+	},
+	"1.309.0":{
+		"DisableHTMLParsing": "true",
+		"searchRerouteForGoogleCrsEnabled": "true",
+         "crsPartialMatchEnabled": "true"
+	},
+	"1.313.0":{
+		"DisableHTMLParsing": "true",
+		"searchRerouteForGoogleCrsEnabled": "false",
+         "crsPartialMatchEnabled": "false"
+	},
+	"1.317.6":{
+		"DisableHTMLParsing": "true",
+		"searchRerouteForGoogleCrsEnabled": "false",
+         "crsPartialMatchEnabled": "false"
+	},
+	"1.324.5":{
+		"DisableHTMLParsing": "true",
+		"searchRerouteForGoogleCrsEnabled": "false",
+         "crsPartialMatchEnabled": "false"
+	},
+	"1.324.8":{
+		"DisableHTMLParsing": "true",
+		"searchRerouteForGoogleCrsEnabled": "false",
+         "crsPartialMatchEnabled": "false"
+	},
+	"1.324.13":{
+		"searchRerouteForGoogleCrsEnabled": "false"
+	},
+	"1.380.0":{
+		"productsInjectionEnabled": "true"
+	},
+	"1.491.1":{
+		"ocfPickupBOPSOnlyAllProductViewsEnabled": "true"
+	},
+	"1.536.0" :{
+		"bizEngineEnabled":"true",
+		"browseRerouteEnabledForGoogleCrs":"true"
+	}	
+}

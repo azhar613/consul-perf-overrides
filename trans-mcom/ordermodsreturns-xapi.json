@@ -1,0 +1,15 @@
+{
+  "1.249.0": {
+"isStorePurchaseGcpEnabled":"true",
+"returnReasonGCPEnabled":"true",
+"trackReturnGCPEnabled":"true"
+  },
+  "1.254.0": {
+  "isStorePurchaseGcpEnabled":"false",
+  "returnReasonGCPEnabled":"false"
+  },
+  "1.254.0": {
+  "isStorePurchaseGcpEnabled":"true",
+  "returnReasonGCPEnabled":"true"
+  }
+}

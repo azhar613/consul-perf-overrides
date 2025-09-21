@@ -1,0 +1,12 @@
+{
+        "1.285.0": {
+            "bagservice.rest.client.max.thread.pool.size": "301"
+        },
+        "1.388.2": {
+            "globalPreciseDeliveryDateEnabled": "true"
+        },
+        "1.472.9":{
+            "globalPreciseDeliveryDateEnabled":"false"
+        }
+        
+}
